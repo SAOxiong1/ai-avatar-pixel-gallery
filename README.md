@@ -39,6 +39,16 @@
 - [perfectpixel-studio](https://github.com/gykim80/perfectpixel-studio) ★677 · `MIT` · AI精灵表生成 — 一句话生成角色精灵表，8方向+100种动作
 - [awesome-pixel-art](https://github.com/Siilwyn/awesome-pixel-art) ★1,313 · `无许可证文件` · 资源清单 — 像素艺术资源精选清单（⚠️未查到许可证文件，只作索引）
 
+## 原创素材 · 三猫像素拟人
+
+八六（卷王）、火炭（准点下班）、AE（补刀）的体素像素拟人形象，2026-12-27 生成，本仓库原创素材。
+
+![三猫全家福](assets/san-mao-pixel/san-mao-family.webp)
+
+| 八六 | 火炭 | AE |
+|---|---|---|
+| ![八六](assets/san-mao-pixel/ba-liu.webp) | ![火炭](assets/san-mao-pixel/huo-tan.webp) | ![AE](assets/san-mao-pixel/ae.webp) |
+
 ## 说明
 
 - 数据文件：`data.json`，与 Muse 空间「AI拟人·像素形象库」共用同一份数据，定期同步更新星标并收录新项目。

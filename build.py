@@ -36,6 +36,7 @@ for cat in data["categories"]:
     for it in [x for x in data["items"] if x["category"]==cat]:
         lines.append(f"- [{it['name']}]({it['url']}) ★{it['stars']:,} · `{it['license']}` · {it['type']} — {it['desc']}"+(f"（{it['note']}）" if it["note"] else ""))
     lines.append("")
+lines += ["## 原创素材 · 三猫像素拟人","","八六（卷王）、火炭（准点下班）、AE（补刀）的体素像素拟人形象，2026-12-27 生成，本仓库原创素材。","","![三猫全家福](assets/san-mao-pixel/san-mao-family.webp)","","| 八六 | 火炭 | AE |","|---|---|---|","| ![八六](assets/san-mao-pixel/ba-liu.webp) | ![火炭](assets/san-mao-pixel/huo-tan.webp) | ![AE](assets/san-mao-pixel/ae.webp) |",""]
 lines += ["## 说明","","- 数据文件：`data.json`，与 Muse 空间「AI拟人·像素形象库」共用同一份数据，定期同步更新星标并收录新项目。","- 无许可证 / 自定义许可证的条目已标注，只作索引，不建议直接使用其素材。",""]
 (root/"README.md").write_text("\n".join(lines),encoding="utf-8")
 print(len(E),"items written")
