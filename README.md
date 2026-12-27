@@ -37,7 +37,7 @@
 - [Universal LPC 角色生成器](https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator) ★2,337 · `GPL-3.0` · 像素角色生成器 — Liberated Pixel Cup 像素角色拼装生成器，导出精灵表（素材逐项授权（多为CC-BY-SA/GPL），用前逐项核）
 - [nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) ★1,876 · `双重许可证` · 像素生成技能 — 不会画画也能做像素游戏：角色/宠物/场景/服装（Dual License，用前读全文）
 - [perfectpixel-studio](https://github.com/gykim80/perfectpixel-studio) ★677 · `MIT` · AI精灵表生成 — 一句话生成角色精灵表，8方向+100种动作
-- [awesome-pixel-art](https://github.com/Siilwyn/awesome-pixel-art) ★1,313 · `无许可证文件` · 资源清单 — 像素艺术资源精选清单（⚠️未查到许可证文件，只作索引）
+- [awesome-pixel-art](https://github.com/Siilwyn/awesome-pixel-art) ★1,313 · `CC0-1.0` · 资源清单 — 像素艺术资源精选清单（清单本身CC0；所链素材各自授权）
 
 ## 原创素材 · 三猫像素拟人
 

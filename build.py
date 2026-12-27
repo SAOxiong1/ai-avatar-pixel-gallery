@@ -24,7 +24,7 @@ E=[
  ("Universal LPC 角色生成器","LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator","像素素材/生成器",2337,"GPL-3.0","像素角色生成器","Liberated Pixel Cup 像素角色拼装生成器，导出精灵表","素材逐项授权（多为CC-BY-SA/GPL），用前逐项核"),
  ("nb3-pixel-craft","cayden970207/nb3-pixel-craft","像素素材/生成器",1876,"双重许可证","像素生成技能","不会画画也能做像素游戏：角色/宠物/场景/服装","Dual License，用前读全文"),
  ("perfectpixel-studio","gykim80/perfectpixel-studio","像素素材/生成器",677,"MIT","AI精灵表生成","一句话生成角色精灵表，8方向+100种动作",""),
- ("awesome-pixel-art","Siilwyn/awesome-pixel-art","像素素材/生成器",1313,"无许可证文件","资源清单","像素艺术资源精选清单","⚠️未查到许可证文件，只作索引"),
+ ("awesome-pixel-art","Siilwyn/awesome-pixel-art","像素素材/生成器",1313,"CC0-1.0","资源清单","像素艺术资源精选清单","清单本身CC0；所链素材各自授权"),
 ]
 data={"title":"AI拟人·像素形象库","updated_at":"2026-12-27","note":"星标为2026-12-27经GitHub核对值；代码许可证≠形象素材授权，商用前逐项核对。只收录链接，不搬运他人素材。","categories":["Live2D拟人","桌宠拟人","像素小人","像素素材/生成器"],
 "items":[{"name":n,"repo":r,"url":f"https://github.com/{r}","category":c,"stars":s,"license":l,"type":t,"desc":d,"note":note} for n,r,c,s,l,t,d,note in E]}
