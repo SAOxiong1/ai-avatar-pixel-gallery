@@ -1,7 +1,7 @@
 import json, pathlib
 root = pathlib.Path(__file__).resolve().parent
-UPDATED_AT = "2026-12-28"
-# name, repo, category, stars(2026-12-28 空间导出核对), license, type, desc, note
+UPDATED_AT = "2026-12-30"
+# name, repo, category, stars(除 PSS-Assets 为 2026-12-30 核对外，其余为 2026-12-28 空间导出核对), license, type, desc, note
 E = [
  ("airi","moeru-ai/airi","Live2D拟人",52646,"MIT","AI伴侣引擎","自托管 AI 伴侣，Live2D/VRM 形象实时语音互动，目标对标 Neuro-sama","代码MIT；自带形象素材另看仓库说明"),
  ("Open-LLM-VTuber","Open-LLM-VTuber/Open-LLM-VTuber","Live2D拟人",15476,"MIT","AI VTuber","本地跑 LLM + Live2D 形象，免手语音、打断对话","适合做自己的 AI 主播/陪聊形象"),
@@ -32,6 +32,7 @@ E = [
  ("nb3-pixel-craft","cayden970207/nb3-pixel-craft","像素素材/生成器",1957,"双重许可证","像素生成技能","不会画画也能做像素游戏：角色/宠物/场景/服装","Dual License，用前读全文"),
  ("awesome-pixel-art","Siilwyn/awesome-pixel-art","像素素材/生成器",1313,"CC0-1.0","资源清单","像素艺术资源精选清单","清单本身 CC0；所列资源各自授权，逐项核"),
  ("perfectpixel-studio","gykim80/perfectpixel-studio","像素素材/生成器",678,"MIT","AI精灵表生成","一句话生成角色精灵表，8方向+100种动作",""),
+ ("PSS-Assets","Soulk000/PSS-Assets","像素素材/生成器",15,"无许可证文件","AI像素素材库","Pixel Soul Studio 本地 AI 生成的像素游戏素材库：300 个题材 × 16/32/64px 三种尺寸共 900 张透明 PNG，12 个分类（人物/武器/道具/怪物/建筑/装备/动物/食物/技能等），在线预览、收藏、批量打包下载","⚠️收录时作者明说尚未声明开源许可证或素材商用、再分发授权：免费下载≠可商用，只索引不搬图，用进游戏前先去 Issues 确认授权"),
 ]
 # 灵感案例：非开源作品，只收录链接与文字描述，绝不搬运/转存其图片
 INSPIRATIONS = [
@@ -59,7 +60,7 @@ data = {
 (root / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 lines = ["# AI拟人·像素形象库", "",
  "收录 GitHub 上 AI 拟人动画形象（Live2D / VRM / 桌宠）和像素形象（像素小人 / 像素办公室 / 像素素材）的开源项目。", "",
- f"> 共 {len(E)} 个 · 星标核对于 {UPDATED_AT} · 只收录链接，不搬运他人素材。**代码许可证 ≠ 形象素材授权**，商用前请逐项核对原仓库。", ""]
+ f"> 共 {len(E)} 个 · PSS-Assets 星标核对于 {UPDATED_AT}，其余核对于 2026-12-28 · 只收录链接，不搬运他人素材。**代码许可证 ≠ 形象素材授权**，商用前请逐项核对原仓库。", ""]
 for cat in data["categories"]:
     lines += [f"## {cat}", ""]
     for it in [x for x in data["items"] if x["category"] == cat]:

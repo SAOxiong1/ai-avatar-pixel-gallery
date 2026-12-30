@@ -1,6 +1,6 @@
 {
   "title": "AI拟人·像素形象库",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-30",
   "note": "星标经GitHub核对；代码许可证≠形象素材授权，商用前逐项核对。只收录链接，不搬运他人素材。",
   "categories": [
     "Live2D拟人",
@@ -327,6 +327,17 @@
       "type": "AI精灵表生成",
       "desc": "一句话生成角色精灵表，8方向+100种动作",
       "note": ""
+    },
+    {
+      "name": "PSS-Assets",
+      "repo": "Soulk000/PSS-Assets",
+      "url": "https://github.com/Soulk000/PSS-Assets",
+      "category": "像素素材/生成器",
+      "stars": 15,
+      "license": "无许可证文件",
+      "type": "AI像素素材库",
+      "desc": "Pixel Soul Studio 本地 AI 生成的像素游戏素材库：300 个题材 × 16/32/64px 三种尺寸共 900 张透明 PNG，12 个分类（人物/武器/道具/怪物/建筑/装备/动物/食物/技能等），在线预览、收藏、批量打包下载",
+      "note": "⚠️收录时作者明说尚未声明开源许可证或素材商用、再分发授权：免费下载≠可商用，只索引不搬图，用进游戏前先去 Issues 确认授权"
     }
   ],
   "inspirations": [

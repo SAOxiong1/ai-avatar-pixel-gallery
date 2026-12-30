@@ -2,7 +2,7 @@
 
 收录 GitHub 上 AI 拟人动画形象（Live2D / VRM / 桌宠）和像素形象（像素小人 / 像素办公室 / 像素素材）的开源项目。
 
-> 共 29 个 · 星标核对于 2026-12-28 · 只收录链接，不搬运他人素材。**代码许可证 ≠ 形象素材授权**，商用前请逐项核对原仓库。
+> 共 30 个 · PSS-Assets 星标核对于 2026-12-30，其余核对于 2026-12-28 · 只收录链接，不搬运他人素材。**代码许可证 ≠ 形象素材授权**，商用前请逐项核对原仓库。
 
 ## Live2D拟人
 
@@ -44,6 +44,7 @@
 - [nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) ★1,957 · `双重许可证` · 像素生成技能 — 不会画画也能做像素游戏：角色/宠物/场景/服装（Dual License，用前读全文）
 - [awesome-pixel-art](https://github.com/Siilwyn/awesome-pixel-art) ★1,313 · `CC0-1.0` · 资源清单 — 像素艺术资源精选清单（清单本身 CC0；所列资源各自授权，逐项核）
 - [perfectpixel-studio](https://github.com/gykim80/perfectpixel-studio) ★678 · `MIT` · AI精灵表生成 — 一句话生成角色精灵表，8方向+100种动作
+- [PSS-Assets](https://github.com/Soulk000/PSS-Assets) ★15 · `无许可证文件` · AI像素素材库 — Pixel Soul Studio 本地 AI 生成的像素游戏素材库：300 个题材 × 16/32/64px 三种尺寸共 900 张透明 PNG，12 个分类（人物/武器/道具/怪物/建筑/装备/动物/食物/技能等），在线预览、收藏、批量打包下载（⚠️收录时作者明说尚未声明开源许可证或素材商用、再分发授权：免费下载≠可商用，只索引不搬图，用进游戏前先去 Issues 确认授权）
 
 ## 灵感案例
 
